@@ -88,6 +88,7 @@ export function Footer() {
         <p className="max-w-sm text-sm leading-7 text-ivory/70">
           Fragrance is not decoration. It is evidence of the person you chose to
           become.
+          
         </p>
       </div>
     </footer>
