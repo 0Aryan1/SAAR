@@ -1,0 +1,29 @@
+{
+  "name": "saar-house-of-identity",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "format": "prettier --write \"src/**/*.{js,jsx,css}\" \"*.{js,json,md,html}\"",
+    "format:check": "prettier --check \"src/**/*.{js,jsx,css}\" \"*.{js,json,md,html}\""
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "autoprefixer": "latest",
+    "framer-motion": "latest",
+    "postcss": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-icons": "latest",
+    "react-router-dom": "latest",
+    "tailwindcss": "^3.4.17",
+    "vite": "latest",
+    "zustand": "latest"
+  },
+  "devDependencies": {
+    "prettier": "^3.9.4"
+  }
+}

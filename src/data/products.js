@@ -1,0 +1,133 @@
+export const products = [
+  {
+    slug: "pressure",
+    name: "Pressure",
+    collection: "ascension",
+    trait: "Relentless",
+    family: "Oud",
+    concentration: "Extrait de Parfum",
+    price: 12900,
+    refillPrice: 7900,
+    story:
+      "Pressure does not break you. It reveals the shape you were built to hold.",
+    notes: {
+      top: ["Saffron", "Bergamot"],
+      heart: ["Oud", "Rose"],
+      base: ["Leather", "Amber"],
+    },
+    profile: [92, 84, 70],
+    tone: "#4b3028",
+  },
+  {
+    slug: "hunger",
+    name: "Hunger",
+    collection: "ascension",
+    trait: "Obsessive",
+    family: "Amber",
+    concentration: "Extrait de Parfum",
+    price: 13900,
+    refillPrice: 8400,
+    story:
+      "Desire, disciplined. Hunger belongs to those who refuse the life they inherited.",
+    notes: {
+      top: ["Black pepper", "Rum"],
+      heart: ["Tobacco", "Cacao"],
+      base: ["Amber", "Vanilla"],
+    },
+    profile: [88, 90, 78],
+    tone: "#5b371e",
+  },
+  {
+    slug: "purpose",
+    name: "Purpose",
+    collection: "ascension",
+    trait: "Status",
+    family: "Woody",
+    concentration: "EDP",
+    price: 11900,
+    refillPrice: 7100,
+    story:
+      "Arrival is not the end. Purpose is what remains when applause disappears.",
+    notes: {
+      top: ["Mandarin", "Juniper"],
+      heart: ["Cedar", "Iris"],
+      base: ["Vetiver", "Musk"],
+    },
+    profile: [82, 72, 84],
+    tone: "#364032",
+  },
+  {
+    slug: "stillness",
+    name: "Stillness",
+    collection: "human",
+    trait: "Calm",
+    family: "Floral",
+    concentration: "EDP",
+    price: 10900,
+    refillPrice: 6500,
+    story:
+      "Quiet is not absence. It is the confidence to leave space untouched.",
+    notes: {
+      top: ["Neroli", "Pear"],
+      heart: ["Iris", "Tea"],
+      base: ["Musk", "Sandalwood"],
+    },
+    profile: [72, 58, 88],
+    tone: "#38423e",
+  },
+  {
+    slug: "instinct",
+    name: "Instinct",
+    collection: "human",
+    trait: "Relentless",
+    family: "Woody",
+    concentration: "EDP",
+    price: 11500,
+    refillPrice: 6900,
+    story:
+      "Before language, there was knowing. Instinct is the truth the body keeps.",
+    notes: {
+      top: ["Fig", "Ginger"],
+      heart: ["Cypress", "Suede"],
+      base: ["Cedar", "Moss"],
+    },
+    profile: [80, 76, 76],
+    tone: "#34362a",
+  },
+  {
+    slug: "legacy",
+    name: "Legacy",
+    collection: "duality",
+    trait: "Status",
+    family: "Oud",
+    concentration: "Extrait de Parfum",
+    price: 14900,
+    refillPrice: 8900,
+    story:
+      "What you build ends. What you become enters every room after you leave.",
+    notes: {
+      top: ["Cardamom", "Plum"],
+      heart: ["Oud", "Incense"],
+      base: ["Ebony", "Labdanum"],
+    },
+    profile: [96, 88, 66],
+    tone: "#3c2931",
+  },
+];
+export const collections = {
+  ascension: {
+    name: "The Ascension",
+    line: "Ambition, given form.",
+    copy: "For the selves forged under pressure. Each composition marks an ascent—not toward approval, but authorship.",
+  },
+  human: {
+    name: "The Human",
+    line: "Depth without disguise.",
+    copy: "Contradiction is not weakness. These compositions make room for instinct, tenderness and the unedited self.",
+  },
+  duality: {
+    name: "The Duality",
+    line: "Hold both truths.",
+    copy: "Light and shadow belong to the same identity. A study in tension, restraint and undeniable presence.",
+  },
+};

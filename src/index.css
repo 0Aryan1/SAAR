@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  color-scheme: dark;
+  background: #0b0b0b;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  background: #0b0b0b;
+  color: #f5f2ea;
+  font-family: Inter, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+::selection {
+  background: #c9a96e;
+  color: #0b0b0b;
+}
+:focus-visible {
+  outline: 2px solid #c9a96e;
+  outline-offset: 4px;
+}
+.grain {
+  position: relative;
+}
+.grain:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.08;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+}
+.bottle {
+  filter: drop-shadow(0 25px 45px rgba(201, 169, 110, 0.18));
+}
+.range {
+  accent-color: #c9a96e;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
